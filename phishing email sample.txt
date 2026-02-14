@@ -1,0 +1,22 @@
+Subject: URGENT: Your Account Will Be Suspended
+
+From: security-team@paypa1-verify.com
+
+Dear Valued Customer,
+
+We have detected unusual activity on your PayPal account. Your account 
+has been temporarily limited until we can verify your identity.
+
+To avoid permanent suspension, please verify your account immediately by 
+clicking the link below:
+
+https://paypal-secure-login.verify-account.com/update
+
+You have 24 hours to complete this verification or your account will be 
+permanently closed and all funds will be frozen.
+
+Thank you for your cooperation,
+PayPal Security Team
+
+---
+PayPal Inc. | Customer Support
